@@ -1,0 +1,32 @@
+[
+  {
+    "company": "A",
+    "role": "Data Analyst",
+    "status": "Applied",
+    "appliedOn": "2026-12-01"
+  },
+  {
+    "company": "B",
+    "role": "Business Analyst",
+    "status": "Interview",
+    "appliedOn": "2026-12-02"
+  },
+  {
+    "company": "C",
+    "role": "ML Engineer",
+    "status": "Interview",
+    "appliedOn": "2026-12-03"
+  },
+  {
+    "company": "D",
+    "role": "Analytics Associate",
+    "status": "Offer",
+    "appliedOn": "2026-12-04"
+  },
+  {
+    "company": "E",
+    "role": "Software Engineer",
+    "status": "Rejected",
+    "appliedOn": "2026-12-05"
+  }
+]
